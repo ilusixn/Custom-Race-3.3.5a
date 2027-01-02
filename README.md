@@ -2,6 +2,10 @@
 
 # CoA Custom Races
 
+<a href="https://ilusixn.github.io/custom-race-showcase/"><img src="https://ilusixn.github.io/custom-race-showcase/logo.png" width="360" alt="ILUSIXN Custom Races"></a>
+
+**[Open the interactive Custom Race Showcase](https://ilusixn.github.io/custom-race-showcase/)**
+
 Every custom race of CoA Custom 1.9.9 (plus the Eunoia / Retail ports) (Conquest of Azeroth, AzerothCore server + CoA client) and nothing else.
 **Read [CREDITS.md](CREDITS.md) first.**
 
